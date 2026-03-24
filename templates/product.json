@@ -141,11 +141,13 @@
               },
               "blocks": {}
             },
-            "cli_app_gift_wrap_option_cmh7V6": {
-              "type": "shopify://apps/cli-app/blocks/gift-wrap-option/019c94d8-c2c5-76d4-b342-feaf295dbeac",
+            "cli_app_addon_option_FiextR": {
+              "type": "shopify://apps/cli-app/blocks/addon-option/019c94d8-c2c5-76d4-b342-feaf295dbeac",
               "settings": {
-                "gift_wrap_label": "Gift wrap this product (+$10)",
-                "gift_wrap_price_cents": 1000,
+                "addon_label": "Add frame (+$25)",
+                "addon_price_cents": 2500,
+                "show_description": false,
+                "addon_description": "Optional short description shown below the checkbox.",
                 "show_estimated_total": true,
                 "spacing_top": 8,
                 "spacing_bottom": 8
@@ -791,7 +793,7 @@
             "reviews",
             "price_a7krng",
             "variant_picker_R3rGDr",
-            "cli_app_gift_wrap_option_cmh7V6",
+            "cli_app_addon_option_FiextR",
             "buy_buttons_eYQEYi",
             "product_description_LfDYCg",
             "group_X39hBc",
