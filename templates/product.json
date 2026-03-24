@@ -68,17 +68,6 @@
             "padding-inline-end": 12
           },
           "blocks": {
-            "cli_app_gift_wrap_option_iFPTgd": {
-              "type": "shopify://apps/cli-app/blocks/gift-wrap-option/019c94d8-c2c5-76d4-b342-feaf295dbeac",
-              "settings": {
-                "gift_wrap_variant_id": "",
-                "gift_wrap_label": "Gift wrap this product (+$10)",
-                "gift_wrap_price_cents": 1000,
-                "show_estimated_total": true,
-                "spacing_top": 8,
-                "spacing_bottom": 8
-              }
-            },
             "text_GnyQiN": {
               "type": "text",
               "name": "t:names.title",
@@ -151,6 +140,17 @@
                 "padding-inline-end": 0
               },
               "blocks": {}
+            },
+            "cli_app_gift_wrap_option_iFPTgd": {
+              "type": "shopify://apps/cli-app/blocks/gift-wrap-option/019c94d8-c2c5-76d4-b342-feaf295dbeac",
+              "settings": {
+                "gift_wrap_variant_id": "",
+                "gift_wrap_label": "Gift wrap this product (+$10)",
+                "gift_wrap_price_cents": 1000,
+                "show_estimated_total": true,
+                "spacing_top": 8,
+                "spacing_bottom": 8
+              }
             },
             "buy_buttons_eYQEYi": {
               "type": "buy-buttons",
@@ -788,11 +788,11 @@
             }
           },
           "block_order": [
-            "cli_app_gift_wrap_option_iFPTgd",
             "text_GnyQiN",
             "reviews",
             "price_a7krng",
             "variant_picker_R3rGDr",
+            "cli_app_gift_wrap_option_iFPTgd",
             "buy_buttons_eYQEYi",
             "product_description_LfDYCg",
             "group_X39hBc",
